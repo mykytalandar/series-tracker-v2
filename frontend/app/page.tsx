@@ -1,5 +1,5 @@
 import { Hand } from "lucide-react";
-import Header from "./components/UI/header";
+import Header from "./components/UI/Header/Header";
 
 export default function Home() {
   return (

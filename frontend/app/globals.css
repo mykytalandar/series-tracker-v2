@@ -1,59 +1,78 @@
 @import "tailwindcss";
 
 :root {
+  --primary: #6366F1;
+  --primary-hover: #4F46E5;
+  --primary-deep: #3730A3;
+  --primary-soft: #D3CDFC;
+
   /* Backgrounds */
-  --background: #FFFFFF;
-  --surface: #A4A1FF;
-  --surface-secondary: #f1f5f9;
+  --background: #F8FAFC;
+  --surface: #FFFFFF;
+  --surface-elevated: #F1F5F9;
+  --surface-hover: #E8E6FE;
+
+  /* Borders */
+  --color-border: #E5E7EB;
+  --aa: black;
+  --bb: white;
+  --cc: green;
 
   /* Text */
-  --primary-text: #0f172a;
-  --text-secondary: #64748b;
-  --button-text: #FFFFFF;
-
-  /* Brand */
-  --primary: #4F46E5;
-  --primary-hover: #1D00A5;
-
-  /* UI */
-  --border: #6F778E;
-  --success: #16a34a;
-  --danger: #dc2626;
+  --primary-text: #0F172A;
+  --text-secondary: #64748B;
 }
 
-.dark {
-  --background: #0f172a;
-  --surface: #1e293b;
-  --surface-secondary: #334155;
+[data-theme="dark"] {
+  --background: #0B0F14;
+  --surface: #111827;
+  --surface-elevated: #1F2937;
+  --surface-hover: #2E2D5A;
 
-  --primary-text: #f8fafc;
-  --text-secondary: #94a3b8;
-  --button-text: #283044;
+  --primary-soft: #363174;
 
-  --primary: #818cf8;
-  --primary-hover: #6366f1;
 
-  --border: #334155;
-  --success: #4ade80;
-  --danger: #f87171;
+  --color-border: #2D3748;
+
+  --primary-text: #F9FAFB;
+  --text-secondary: #9CA3AF;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-surface: var(--surface);
-  --color-surface-secondary: var(--surface-secondary);
-
-  --color-button-text: var(--button-text);
-
-  --color-foreground: var(--foreground);
-  --color-text-secondary: var(--text-secondary);
 
   --color-primary: var(--primary);
   --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-deep: #3730A3;
 
-  --color-border: var(--border);
-  --color-success: var(--success);
-  --color-danger: var(--danger);
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-hover: var(--surface-hover);
+
+  --color-border: var(--color-border);
+
+  --color-primary-text: var(--primary-text);
+  --color-text-secondary: var(--text-secondary);
+  --color-button-text: #FFFFFF;
+
+  --color-theme-icon-light: #FFFFFF;
+  --color-theme-icon-dark: #111827;
+}
+
+@layer base {
+  div,
+  body,
+  button,
+  input,
+  textarea,
+  select,
+  article {
+    transition:
+      background-color 300ms ease-in-out,
+      color 300ms ease-in-out,
+      border-color 300ms ease-in-out;
+  }
 }
 
 @theme inline {
@@ -68,4 +87,8 @@ body {
   margin: 0;
   color: var(--primary-text);
   font-family: var(--font-plus-jakarta), sans-serif;
+}
+
+button {
+  cursor: pointer;
 }
