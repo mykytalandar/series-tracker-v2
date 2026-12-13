@@ -11,10 +11,6 @@ export default function SidebarThemeSwitcher({
 }: SidebarThemeSwitcherProps) {
   return (
     <div className="flex flex-row justify-between items-center">
-      <div className="flex gap-[30px]">
-        <Sun size={25} />
-        <span className="text-lg font-semibold">Theme</span>
-      </div>
       <div className="flex flex-row gap-[20px] items-center rounded-[20px] p-2 bg-primary-soft">
         <button
           type="button"

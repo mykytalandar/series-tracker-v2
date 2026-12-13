@@ -13,9 +13,9 @@ export default function SidebarActions() {
             href={action.href}
             className="p-4 hover:bg-surface-hover hover:text-primary-deep rounded-[15px]"
           >
-            <div className="flex items-center gap-[30px] ml-[25px]">
-              <Icon size={25} />
-              <span className="text-lg font-semibold">{action.label}</span>
+            <div className="flex items-center gap-[20px] ml-[25px]">
+              <Icon size={20} />
+              <span className="text-base font-semibold">{action.label}</span>
             </div>
           </Link>
         );

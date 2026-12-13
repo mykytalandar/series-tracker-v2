@@ -1,20 +1,26 @@
-import { Astroid } from "lucide-react";
+import { Astroid, Sun } from "lucide-react";
 import ThemeSwitcher from "../../ThemeSwitcher/ThemeSwitcher";
 
 export default function SidebarFooter() {
   return (
     <>
       <div className="flex flex-col py-5">
-        <div className="p-4 ml-[25px]">
-          <ThemeSwitcher variant="sidebar" />
+        <div className="p-4">
+          <div className="flex items-center justify-between ml-[25px]">
+            <div className="flex items-center gap-[20px]">
+              <Sun size={20} />
+              <span className="text-lg font-semibold">Theme</span>
+            </div>
+            <ThemeSwitcher variant="sidebar" />
+          </div>
         </div>
       </div>
 
       <div
         className="
           relative overflow-hidden
-          flex items-center gap-[20px] 
-          mt-[20px] p-6
+          flex justify-between items-center gap-[10px] 
+          mt-[20px] p-3
           bg-surface-hover rounded-[15px]
         "
       >
@@ -32,7 +38,7 @@ export default function SidebarFooter() {
         />
         <div className="flex flex-col">
           <span className="text-lg font-bold z-10">Track.Organize.Enjoy</span>
-          <span className="font-medium z-10">
+          <span className="text-text-secondary font-medium z-10">
             Your personal series tracker.
           </span>
         </div>
