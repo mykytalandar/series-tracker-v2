@@ -1,12 +1,12 @@
 "use client";
 
-import { Clapperboard, Menu } from "lucide-react";
-import ThemeSwitcher from "../../ThemeSwitcher/ThemeSwitcher";
-import { useEffect, useState } from "react";
+import { Menu } from "lucide-react";
+import { useState } from "react";
 import Sidebar from "../Sidebar/Sidebar";
+import Logo from "../../shared/Logo/Logo";
 
 export default function Header() {
-  const [isSidebarOpen, setIsSidebarOpen] = useState(true);
+  const [isSidebarOpen, setIsSidebarOpen] = useState(false);
 
   const toggleMenu = () => {
     setIsSidebarOpen((prev) => !prev);
@@ -17,23 +17,19 @@ export default function Header() {
   };
 
   return (
-    <header className="flex row justify-between items-center p-5">
+    <header className="flex row justify-between items-center py-[20px] px-[20px]">
       <div className="flex gap-[10px] items-center">
-        <div className="bg-black w-[40px] h-[40px] rounded-[10px] flex justify-center items-center">
-          <Clapperboard className="text-primary" />
-        </div>
-        <span className="text-xl font-bold">
-          Series <br />
-          Tracker
+        <Logo size={30} />
+        <span className="text-lg font-extrabold leading-none">
+          Series <br /> Tracker
         </span>
       </div>
-      <ThemeSwitcher />
-      <div className="flex row justify-between gap-[30px]">
-        <button className="font-semibold">Log In</button>
+      <div className="flex row justify-between items-center gap-[15px]">
+        <button className="font-bold text-sm text-nowrap">Log In</button>
         <button
           className="
-            font-semibold text-button-text
-            px-4 py-3
+            font-semibold text-sm text-button-text text-nowrap 
+            px-3 py-3
             rounded-[12px]
             bg-primary hover:bg-primary-hover
           "

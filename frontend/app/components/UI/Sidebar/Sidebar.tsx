@@ -40,11 +40,12 @@ export default function Sidebar({ isOpen, onClose }: Props) {
         `}
         onClick={onClose}
       />
+
       <aside
         className={`
           fixed right-0 top-0 z-50
           h-full w-[85%]
-          p-5
+          py-[20px] px-[20px]
           bg-background rounded-l-[15px]
           transform transition-transform duration-300 ease-in-out
           ${isOpen ? "translate-x-0" : "translate-x-full"}
