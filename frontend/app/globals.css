@@ -1,62 +1,163 @@
 @import "tailwindcss";
 
 :root {
+  --primary: #6366F1;
+  --primary-hover: #4F46E5;
+  --primary-deep: #3730A3;
+  --primary-soft: #D3CDFC;
+
   /* Backgrounds */
-  --background: #FFFFFF;
-  --surface: #f8fafc;
-  --surface-secondary: #f1f5f9;
+  --background: #FAF8FF;
+  --surface: #FFFFFF;
+  --surface-elevated: #F5F5FF;
+  --surface-hover: #E8E6FE;
+
+  /* Borders */
+  --color-border: #E5E7EB;
 
   /* Text */
-  --primary-text: #0f172a;
-  --text-secondary: #64748b;
+  --primary-text: #0F172A;
+  --text-secondary: #272D36;
 
-  /* Brand */
-  --primary: #6366f1;
-  --primary-hover: #4f46e5;
-
-  /* UI */
-  --border: #e2e8f0;
-  --success: #16a34a;
-  --danger: #dc2626;
+  --aa: red;
+  --bb: red;
+  --cc: red;
+  --ee: red;
 }
 
-.dark {
-  --background: #0f172a;
-  --surface: #1e293b;
-  --surface-secondary: #334155;
 
-  --primary-text: #f8fafc;
-  --text-secondary: #94a3b8;
-
-  --primary: #818cf8;
-  --primary-hover: #6366f1;
-
-  --border: #334155;
-  --success: #4ade80;
-  --danger: #f87171;
+.feature-icon--purple {
+  border: 1px solid #CECCF8;
+  background-color: #EEEDFD;
+  color: #4F46E5;
 }
 
+.feature-icon--green {
+  border: 1px solid #BDEBDC;
+  background-color: #E8F8F3;
+  color: #059669;
+}
+
+.feature-icon--orange {
+  border: 1px solid #FCE5BB;
+  background-color: #FEF6E7;
+  color: #D97706;
+}
+
+.card {
+  border: 1px solid #E8ECFF;
+  box-shadow: 0 2px 8px -5px rgba(0, 0, 0, 0.5);
+  -webkit-box-shadow: 0 2px 8px -5px rgba(0, 0, 0, 0.5);
+  -moz-box-shadow:0 2px 8px -5px rgba(0, 0, 0, 0.5);
+}
+
+.github-icon--dark {
+  display: none;
+}
+
+
+[data-theme="dark"] {
+  --background: #0F131C;
+  --surface: #181C24;
+  --surface-elevated: #0A0E16;
+  --surface-hover: #2E2D5A;
+
+  --primary-soft: #363174;
+
+
+  --color-border: #2D3748;
+
+  --primary-text: #F9FAFB;
+  --text-secondary: #CFD4DD;
+
+  .feature-icon--purple {
+    border: none;
+    background-color: #292C39;
+    color: #C0C1FF;
+  }
+
+  .feature-icon--green {
+    border: none;
+    background-color: #1E2F30;
+    color: #4EDEA3;
+  }
+
+  .feature-icon--orange {
+    border: none;
+    background-color: #2F2B29;
+    color: #FFB95F;
+  }
+
+  .card {
+    border: none;
+  }
+
+  .github-icon--light {
+    display: none;
+  }
+
+  .github-icon--dark {
+    display: block;
+  }
+}
 @theme inline {
-  --color-background: var(--background);
-  --color-surface: var(--surface);
-  --color-surface-secondary: var(--surface-secondary);
-
-  --color-foreground: var(--foreground);
-  --color-text-secondary: var(--text-secondary);
 
   --color-primary: var(--primary);
   --color-primary-hover: var(--primary-hover);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-deep: #3730A3;
 
-  --color-border: var(--border);
-  --color-success: var(--success);
-  --color-danger: var(--danger);
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-hover: var(--surface-hover);
+
+  --color-border: var(--color-border);
+  --color-border-primary: #E8ECFF;
+
+  --color-primary-text: var(--primary-text);
+  --color-text-secondary: var(--text-secondary);
+  --color-button-text: #FFFFFF;
+
+  --color-theme-icon-light: #FFFFFF;
+  --color-theme-icon-dark: #111827;
+}
+
+@layer base {
+  div,
+  body,
+  button,
+  input,
+  textarea,
+  select,
+  article {
+    transition:
+      background-color 300ms ease-in-out,
+      color 300ms ease-in-out,
+      border-color 300ms ease-in-out;
+  }
+}
+
+@theme inline {
+  --font-sans: var(--font-plus-jakarta);
+  --font-jet-brains: var(--font-jet-brains);
 }
 
 * {
   box-sizing: border-box;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   margin: 0;
   color: var(--primary-text);
+  font-family: var(--font-plus-jakarta), sans-serif;
+  letter-spacing: 0em;
+}
+
+button {
+  cursor: pointer;
 }
