@@ -3,8 +3,6 @@
 import BrandLogo from "@/components/shared/BrandLogo/BrandLogo";
 import Container from "@/components/shared/Container/Container";
 import Link from "next/link";
-import githubIconBlack from "../../../public/GitHub_Invertocat_Black.svg";
-import githubIconWhite from "../../../public/GitHub_Invertocat_White.svg";
 import Image from "next/image";
 
 type FooterLinkType = {
@@ -48,14 +46,14 @@ export default function Footer() {
           </span>
           <a href={PROJECT_LINK}>
             <Image
-              src={githubIconBlack}
+              src="/GitHub_Invertocat_Black.svg"
               width={20}
               height={20}
               alt="Github Icon"
               className="github-icon--light"
             />
             <Image
-              src={githubIconWhite}
+              src="/GitHub_Invertocat_White.svg"
               width={20}
               height={20}
               alt="Github Icon"
