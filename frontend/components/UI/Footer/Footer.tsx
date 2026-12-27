@@ -46,14 +46,14 @@ export default function Footer() {
           </span>
           <a href={PROJECT_LINK}>
             <Image
-              src={"/GitHub_Invertocat_Black.svg"}
+              src="/GitHub_Invertocat_Black.svg"
               width={20}
               height={20}
               alt="Github Icon"
               className="github-icon--light"
             />
             <Image
-              src={"/GitHub_Invertocat_White.svg"}
+              src="/GitHub_Invertocat_White.svg"
               width={20}
               height={20}
               alt="Github Icon"
