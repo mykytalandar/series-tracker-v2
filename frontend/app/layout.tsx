@@ -3,6 +3,11 @@ import { Plus_Jakarta_Sans } from "next/font/google";
 import { JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "../components/ThemeProvider/ThemeProvider";
+import { ReactNode } from "react";
+
+type LayoutProps = {
+  children: ReactNode;
+};
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin", "latin-ext", "cyrillic-ext"],
@@ -21,7 +26,7 @@ export const metadata: Metadata = {
   description: "All your series in one place",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({ children }: LayoutProps) {
   return (
     <html
       lang="en"
