@@ -61,12 +61,12 @@ export default function FeaturesSection() {
           {featuresList.map((item) => {
             const Icon = item.icon;
             return (
-              <Card key={item.title}>
+              <Card key={item.title} className="flex flex-row gap-[20px]">
                 <div
                   className={`
                     feature-icon--${item.variant}
                     flex justify-center items-center 
-                    p-2 min-h-[50px] min-w-[50px] rounded-[15px]
+                    p-2 min-h-[50px] min-w-[50px] max-h-[50px] rounded-[15px]
                   `}
                 >
                   <Icon strokeWidth={2.5} size={25} />

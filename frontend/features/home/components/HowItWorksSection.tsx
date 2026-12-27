@@ -58,30 +58,28 @@ export default function HowItWorksSection() {
           {steps.map((step) => {
             const Icon = step.icon;
             return (
-              <Card key={step.label}>
-                <div className="flex flex-col gap-[10px]">
-                  <div className="flex flex-row justify-between items-center">
-                    <span
-                      className="
-                        text-sm font-semibold text-primary font-(family-name:--font-jet-brains)
-                        py-1 px-2 bg-surface-hover rounded-[8px]
+              <Card key={step.label} className="flex flex-col gap-[10px]">
+                <div className="flex flex-row justify-between">
+                  <span
+                    className="
+                        text-sm font-semibold text-primary font-(family-name:--font-jet-brains) text-center
+                        py-1 px-2 w-[80px] bg-surface-hover rounded-[8px]
                         border border-primary
                       "
-                    >
-                      {step.step}
-                    </span>
-                    <Icon
-                      size={25}
-                      strokeWidth={1.5}
-                      className="text-[#777587]"
-                    />
-                  </div>
-                  <div>
-                    <h4 className="text-base font-semibold">{step.label}</h4>
-                    <span className="block text-left text-sm font-normal text-center text-text-secondary mt-[5px]">
-                      {step.subtitle}
-                    </span>
-                  </div>
+                  >
+                    {step.step}
+                  </span>
+                  <Icon
+                    size={25}
+                    strokeWidth={1.5}
+                    className="text-[#777587]"
+                  />
+                </div>
+                <div>
+                  <h4 className="text-base font-semibold">{step.label}</h4>
+                  <span className="block text-left text-sm font-normal text-center text-text-secondary mt-[5px]">
+                    {step.subtitle}
+                  </span>
                 </div>
               </Card>
             );

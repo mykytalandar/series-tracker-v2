@@ -8,9 +8,8 @@ export default function Card({ children, className = "" }: Props) {
     <li
       className={`
         card
-        flex flex-row items-start gap-[20px]
+        p-5 w-full
         bg-surface rounded-[15px]
-        p-5
         ${className}
       `}
     >
