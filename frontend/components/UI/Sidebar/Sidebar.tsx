@@ -53,8 +53,8 @@ export default function Sidebar({ isOpen, onClose }: Props) {
       >
         <SidebarHeader onClose={onClose} />
         <div className="flex flex-col divide-y divide-border">
-          <SidebarNavigation />
-          <SidebarActions />
+          <SidebarNavigation onClose={onClose} />
+          <SidebarActions/>
           <SidebarFooter />
         </div>
       </aside>

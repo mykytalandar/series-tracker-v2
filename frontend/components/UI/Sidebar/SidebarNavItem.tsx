@@ -4,15 +4,17 @@ import { usePathname } from "next/navigation";
 
 type Props = {
   item: SidebarItem;
+  onClose: () => void;
 };
 
-export default function SidebarNavItem({ item }: Props) {
+export default function SidebarNavItem({ item, onClose }: Props) {
   const Icon = item.icon;
   const pathname = usePathname();
 
   return (
     <Link
       href={item.href}
+      onClick={onClose}
       className={`
         p-3 rounded-[15px]
         ${pathname === item.href ? "bg-surface-hover text-primary-deep" : ""}

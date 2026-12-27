@@ -3,7 +3,7 @@
 import { Menu } from "lucide-react";
 import { useState } from "react";
 import Sidebar from "../Sidebar/Sidebar";
-import Logo from "../../shared/Logo/Logo";
+import BrandLogo from "@/components/shared/BrandLogo/BrandLogo";
 
 export default function Header() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
@@ -18,12 +18,7 @@ export default function Header() {
 
   return (
     <header className="flex row justify-between items-center py-[20px] px-[20px]">
-      <div className="flex gap-[10px] items-center">
-        <Logo size={30} />
-        <span className="text-lg font-extrabold leading-none">
-          Series <br /> Tracker
-        </span>
-      </div>
+      <BrandLogo />
       <div className="flex row justify-between items-center gap-[15px]">
         <button className="font-bold text-sm text-nowrap">Log In</button>
         <button
