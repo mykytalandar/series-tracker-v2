@@ -8,8 +8,9 @@ export default function Card({ children, className = "" }: Props) {
     <li
       className={`
         card
-        p-5 w-full
+        p-5 sm:p-4 lg:p-7 w-full
         bg-surface rounded-[15px]
+        hover:cursor-pointer
         ${className}
       `}
     >

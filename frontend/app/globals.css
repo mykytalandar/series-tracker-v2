@@ -19,10 +19,9 @@
   --primary-text: #0F172A;
   --text-secondary: #272D36;
 
-  --aa: red;
-  --bb: red;
-  --cc: red;
+
   --ee: red;
+  --aa: red;
 }
 
 
@@ -49,6 +48,17 @@
   box-shadow: 0 2px 8px -5px rgba(0, 0, 0, 0.5);
   -webkit-box-shadow: 0 2px 8px -5px rgba(0, 0, 0, 0.5);
   -moz-box-shadow:0 2px 8px -5px rgba(0, 0, 0, 0.5);
+  transition: border-color 200ms ease-in-out;
+  transition: transform 200ms ease-in-out;
+}
+
+.card:hover {
+  border: 1px solid var(--primary);
+  transform: scale(1.05);
+}
+
+.image-card--dark {
+  display: none;
 }
 
 .github-icon--dark {
@@ -87,9 +97,15 @@
     background-color: #2F2B29;
     color: #FFB95F;
   }
-
+  
   .card {
-    border: none;
+    border: 1px solid var(--surface);
+    transition: border-color 200ms ease-in-out;
+    transition: transform 200ms ease-in-out;
+  }
+
+  .card:hover {
+    border: 1px solid var(--primary);
   }
 
   .github-icon--light {
@@ -97,6 +113,14 @@
   }
 
   .github-icon--dark {
+    display: block;
+  }
+
+  .image-card--light {
+    display: none;
+  } 
+
+  .image-card--dark {
     display: block;
   }
 }
@@ -114,6 +138,7 @@
 
   --color-border: var(--color-border);
   --color-border-primary: #E8ECFF;
+  --color-border-secondary: #e2e7ff;
 
   --color-primary-text: var(--primary-text);
   --color-text-secondary: var(--text-secondary);
@@ -124,6 +149,7 @@
 }
 
 @layer base {
+  a,
   div,
   body,
   button,
@@ -132,9 +158,9 @@
   select,
   article {
     transition:
-      background-color 300ms ease-in-out,
-      color 300ms ease-in-out,
-      border-color 300ms ease-in-out;
+      background-color 200ms ease-in-out,
+      color 200ms ease-in-out,
+      border-color 200ms ease-in-out;
   }
 }
 

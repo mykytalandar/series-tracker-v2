@@ -4,9 +4,10 @@ import { useTheme } from "next-themes";
 import { Sun } from "lucide-react";
 import { useSyncExternalStore } from "react";
 import SidebarThemeSwitcher from "./SidebarThemeSwitcher";
+import HeaderThemeSwitcher from "./HeaderThemeSwitcher";
 
 type ThemeSwitcherProps = {
-  variant: "sidebar";
+  variant: "sidebar" | "header";
 };
 
 export default function ThemeSwitcher({ variant }: ThemeSwitcherProps) {
@@ -41,5 +42,9 @@ export default function ThemeSwitcher({ variant }: ThemeSwitcherProps) {
       return (
         <SidebarThemeSwitcher toggleTheme={toggleTheme} isDarkTheme={isDarkTheme} />
       );
+    case "header":
+      return (
+        <HeaderThemeSwitcher toggleTheme={toggleTheme} isDarkTheme={isDarkTheme} />
+      )
   }
 }
