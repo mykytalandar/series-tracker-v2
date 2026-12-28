@@ -17,12 +17,12 @@ export default function SidebarNavItem({ item, onClose }: Props) {
       onClick={onClose}
       className={`
         p-3 rounded-[15px]
-        ${pathname === item.href ? "bg-surface-hover text-primary-deep" : ""}
+        ${pathname === item.href ? "bg-surface-hover text-primary" : ""}
       `}
     >
       <div className="flex row items-center gap-[20px] ml-[20px]">
         <Icon size={25} />
-        <span className="text-lg font-semibold">{item.label}</span>
+        <span className="text-base font-semibold">{item.label}</span>
       </div>
     </Link>
   );

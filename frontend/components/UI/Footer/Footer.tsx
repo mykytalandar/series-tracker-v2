@@ -23,8 +23,9 @@ const footerLinks: FooterLinkType[] = [
 
 export default function Footer() {
   return (
-    <footer className="pt-[20px] pb-[40px] border-t-2 border-border">
-      <Container>
+    <footer className="pt-[20px] pb-[40px] lg:py-[30px] border-t-2 border-border">
+      {/* Mobile/Tablet Footer */}
+      <Container className="lg:hidden">
         <div className="flex flex-col gap-[15px]">
           <div className="flex flex-row justify-between">
             <BrandLogo />
@@ -61,6 +62,24 @@ export default function Footer() {
             />
           </a>
         </div>
+      </Container>
+
+      {/* Desktop Footer */}
+      <Container className="hidden lg:flex lg:flex-row lg:justify-between lg:items-center">
+        <BrandLogo />
+        <span className="text-sm text-text-secondary font-medium">
+          © {CURRENT_YEAR} Series Tracker. All rights reserved.
+        </span>
+        <ul className="flex flec-row justify-start gap-[15px] pb-[15px] lg:pb-0">
+          {footerLinks.map((link) => (
+            <li key={link.id}>
+              <Link href={link.href} className="text-sm text-text-secondary hover:text-primary">
+                {link.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <div>EN--</div>
       </Container>
     </footer>
   );

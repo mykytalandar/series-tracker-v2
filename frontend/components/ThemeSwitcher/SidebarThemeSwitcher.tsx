@@ -11,7 +11,7 @@ export default function SidebarThemeSwitcher({
 }: SidebarThemeSwitcherProps) {
   return (
     <div className="flex flex-row justify-between items-center">
-      <div className="flex flex-row gap-[20px] items-center rounded-[20px] p-2 bg-primary-soft">
+      <div className="flex flex-row gap-[15px] items-center rounded-[20px] p-2 bg-primary-soft">
         <button
           type="button"
           onClick={toggleTheme}
