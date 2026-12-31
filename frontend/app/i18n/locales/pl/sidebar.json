@@ -1,0 +1,14 @@
+{
+  "sidebar": {
+    "home": "Strona główna",
+    "features": "Możliwości",
+    "howItWorks": "Jak to działa",
+    "login": "Zaloguj się",
+    "register": "Zarejestruj się",
+    "theme": "Motyw",
+    "slogan": {
+      "tagline": "Śledź. Porządkuj. Ciesz się.",
+      "subtitle": "Twój osobisty tracker seriali."
+    }
+  }
+}

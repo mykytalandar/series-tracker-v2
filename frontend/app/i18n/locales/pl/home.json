@@ -1,0 +1,54 @@
+{
+  "hero": {
+    "title": {
+      "allYour": "Wszystkie",
+      "series": "Twoje Seriale.",
+      "inOnePlace": "W jednym miejscu."
+    },
+    "description": "Uporządkuj swoją listę do obejrzenia, śledź postępy w każdym odcinku i zawsze wracaj do momentu, w którym skończyłeś.",
+    "getStarted": "Zacznij"
+  },
+  "features": {
+    "name": "Możliwości",
+    "title": "Dlaczego Series Tracker?",
+    "description": "Wszystko, czego potrzebujesz, żeby mieć swoje ulubione seriale pod kontrolą.",
+    "precisionTimecode": {
+      "title": "Dokładny znacznik czasu co do sekundy",
+      "description": "Koniec z szukaniem odpowiedniej minuty. Zapisuj dokładny moment w każdym odcinku"
+    },
+    "personalLibrary": {
+      "title": "Twoja kompletna biblioteka",
+      "description": "Kategoryzuj seriale na: Oglądam, Planuję, Obejrzane i Porzucone — jednym kliknięciem."
+    },
+    "watchAnalytics": {
+      "title": "Szczegółowe statystyki oglądania",
+      "description": "Sprawdzaj łączny czas oglądania, ulubione gatunki i swoje nawyki serialowe."
+    },
+    "searchAndReleases": {
+      "title": "Błyskawiczne wyszukiwanie i premiery",
+      "description": "Otrzymuj powiadomienia o nowych sezonach i odkrywaj kolejne ulubione tytuły."
+    }
+  },
+  "howItWorks": {
+    "name": "Jak to działa",
+    "title": "Trzy kroki do pełnej kontroli nad serialami",
+    "description": "Trzy proste kroki, dzięki którym zawsze masz swoje postępy pod ręką.",
+    "steps": {
+      "step01": {
+        "number": "Krok 01",
+        "label": "Załóż konto",
+        "subtitle": "Zarejestruj się w kilka sekund i zacznij tworzyć swoją bibliotekę."
+      },
+      "step02": {
+        "number": "Krok 02",
+        "label": "Dodaj seriale do biblioteki",
+        "subtitle": "Znajdź ulubione tytuły i dodaj je do swojej listy do obejrzenia."
+      },
+      "step03": {
+        "number": "Krok 03",
+        "label": "Śledź swoje postępy",
+        "subtitle": "Odhaczaj obejrzane odcinki i zawsze wracaj dokładnie tam, gdzie ostatnio była przerwa."
+      }
+    }
+  }
+}

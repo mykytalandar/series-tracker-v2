@@ -8,43 +8,43 @@ import {
 import type { LucideIcon } from "lucide-react";
 
 export type SidebarItem = {
-  label: string;
+  labelKey: string;
   href: string;
   icon: LucideIcon;
 };
 
 export const sidebarItems: SidebarItem[] = [
   {
-    label: "Home",
+    labelKey: "sidebar.home",
     href: "/",
     icon: House,
   },
   {
-    label: "Features",
+    labelKey: "sidebar.features",
     href: "/#features",
     icon: Layers,
   },
   {
-    label: "How It Works",
+    labelKey: "sidebar.howItWorks",
     href: "/#how-it-works",
     icon: Workflow,
   },
 ];
 
 export type SidebarActionItem = {
-  label: string;
+  labelKey: string;
   href: string;
   icon: LucideIcon;
 };
 
 export const sidebarActions: SidebarActionItem[] = [
   {
-    label: "Log In",
+    labelKey: "sidebar.login",
     href: "/login",
     icon: SquareArrowRightEnter,
   },
   {
-    label: "Sign Up",
+    labelKey: "sidebar.register",
     href: "/register",
     icon: FilePen,
   },

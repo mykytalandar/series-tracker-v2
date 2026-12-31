@@ -1,0 +1,8 @@
+{
+  "appName": "Series Tracker",
+  "header": {
+    "login": "Log In",
+    "register": "Sign Up",
+    "auth": "Log in / Sign up"
+  }
+}
