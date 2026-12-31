@@ -2,96 +2,74 @@ import Container from "@/components/shared/Container/Container";
 import Card from "@/components/UI/Card/Card";
 import {
   BellRing,
-  Bookmark,
   ChartColumn,
-  CircleCheck,
   ClockPlus,
   LibraryBig,
-  Search,
   type LucideIcon,
 } from "lucide-react";
+import { useT } from "next-i18next/client";
 
 type FeaturesListType = {
-  title: string;
-  description: string;
+  id: string;
+  titleKey: string;
+  descriptionKey: string;
   icon: LucideIcon;
   variant: string;
 };
 
-const featuresListV1: FeaturesListType[] = [
+const featuresList: FeaturesListType[] = [
   {
-    title: "Track Progress",
-    description: "Save your watching position precisely.",
-    icon: CircleCheck,
-    variant: "purple",
-  },
-  {
-    title: "Discover More",
-    description: "Find new series with ease.",
-    icon: Search,
-    variant: "green",
-  },
-  {
-    title: "View Statistics",
-    description: "Get insights about your watching habits.",
-    icon: ChartColumn,
-    variant: "orange",
-  },
-  {
-    title: "Plan Ahead",
-    description: "Add series to your watchlist.",
-    icon: Bookmark,
-    variant: "purple",
-  },
-];
-
-const featuresListV2: FeaturesListType[] = [
-  {
-    title: "Precision Timecode to the Second",
-    description: "Never wonder what minute you stopped at. Pinpoint exact timestamps in every episode.",
+    id: "precision-timecode",
+    titleKey: "features.precisionTimecode.title",
+    descriptionKey: "features.precisionTimecode.description",
     icon: ClockPlus,
     variant: "purple",
   },
   {
-    title: "Complete Personal Library",
-    description: "Categorize into Watching, Plan to Watch, Completed, and Dropped with one tap.",
+    id: "personal-library",
+    titleKey: "features.personalLibrary.title",
+    descriptionKey: "features.personalLibrary.description",
     icon: LibraryBig,
     variant: "green",
   },
   {
-    title: "Deep Watch Analytics",
-    description: "Analyze total watch time, favorite genres, and binge-watching habits.",
+    id: "watch-analytics",
+    titleKey: "features.watchAnalytics.title",
+    descriptionKey: "features.watchAnalytics.description",
     icon: ChartColumn,
     variant: "orange",
   },
   {
-    title: "Instant Search & Releases",
-    description: "Get notified about new seasons and discover your next favorite show.",
+    id: "search-and-releases",
+    titleKey: "features.searchAndReleases.title",
+    descriptionKey: "features.searchAndReleases.description",
     icon: BellRing,
     variant: "purple",
   },
 ];
 
 export default function FeaturesSection() {
+  const { t } = useT("home");
+
   return (
     <section id="features">
       <Container>
         <div className="flex flex-col justify-center items-center gap-[5px]">
-          <span className="text-primary text-sm  font-semibold font-(family-name:--font-jet-brains)">
-            FEATURES
+          <span className="text-primary text-sm font-semibold font-(family-name:--font-jet-brains) uppercase">
+            {t("features.name")}
           </span>
           <h3 className="text-xl lg:text-3xl font-extrabold text-center">
-            Why Series Tracker ?
+            {t("features.title")}
           </h3>
           <span className="text-sm lg:text-base font-normal text-center text-text-secondary w-[95%]">
-            Everything you need to keep track of your favorite series.
+            {t("features.description")}
           </span>
         </div>
         <ul className="flex flex-col gap-[10px] mt-[25px] sm:grid sm:grid-cols-2 sm:grid-rows-2 sm:gap-[25px]">
-          {featuresListV2.map((item) => {
+          {featuresList.map((item) => {
             const Icon = item.icon;
             return (
-              <Card key={item.title} className="flex flex-row gap-[20px]">
+              <Card key={item.id} className="flex flex-row gap-[20px]">
                 <div
                   className={`
                     feature-icon--${item.variant}
@@ -102,9 +80,9 @@ export default function FeaturesSection() {
                   <Icon strokeWidth={2} size={25} />
                 </div>
                 <div className="flex flex-col gap-[6px]">
-                  <h4 className="text-base font-semibold">{item.title}</h4>
+                  <h4 className="text-base font-semibold">{t(item.titleKey)}</h4>
                   <span className="font-normal text-sm text-text-secondary">
-                    {item.description}
+                    {t(item.descriptionKey)}
                   </span>
                 </div>
               </Card>

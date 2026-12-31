@@ -8,49 +8,58 @@ import {
   ListPlus,
   type LucideIcon,
 } from "lucide-react";
+import { useT } from "next-i18next/client";
 
 type StepsType = {
-  step: string;
-  label: string;
-  subtitle: string;
+  id: string;
+  stepKey: string;
+  labelKey: string;
+  subtitleKey: string;
   icon: LucideIcon;
 };
 
 const steps: StepsType[] = [
   {
-    step: "STEP 01",
-    label: "Create your account",
-    subtitle: "Sign up in seconds to get started with your personal library.",
+    id: "step-01",
+    stepKey: "howItWorks.steps.step01.number",
+    labelKey: "howItWorks.steps.step01.label",
+    subtitleKey: "howItWorks.steps.step01.subtitle",
     icon: CirclePlus,
   },
   {
-    step: "STEP 02",
-    label: "Add series to your library",
-    subtitle: "Find your favorite TV shows and add them to your watchlist.",
+    id: "step-02",
+    stepKey: "howItWorks.steps.step02.number",
+    labelKey: "howItWorks.steps.step02.label",
+    subtitleKey: "howItWorks.steps.step02.subtitle",
     icon: ListPlus,
   },
   {
-    step: "STEP 03",
-    label: "Track your progress",
-    subtitle:
-      "Keep track of watched episodes and always know where you left off.",
+    id: "step-03",
+    stepKey: "howItWorks.steps.step03.number",
+    labelKey: "howItWorks.steps.step03.label",
+    subtitleKey: "howItWorks.steps.step03.subtitle",
     icon: ChartNoAxesCombined,
   },
 ];
 
 export default function HowItWorksSection() {
+  const { t } = useT("home");
+
   return (
-    <section id="how-it-works" className="bg-surface-elevated pt-[30px] pb-[40px] lg:py-[40px]">
+    <section
+      id="how-it-works"
+      className="bg-surface-elevated pt-[30px] pb-[40px] lg:py-[40px]"
+    >
       <Container>
         <div className="flex flex-col justify-center items-center gap-[5px]">
-          <span className="text-primary text-sm font-semibold font-(family-name:--font-jet-brains)">
-            HOW IT WORKS
+          <span className="text-primary text-sm font-semibold font-(family-name:--font-jet-brains) uppercase">
+            {t("howItWorks.name")}
           </span>
           <h3 className="text-lg lg:text-3xl font-extrabold text-center">
-            Three steps to total series control
+            {t("howItWorks.title")}
           </h3>
           <span className="text-sm lg:text-base font-normal text-center text-text-secondary w-[95%]">
-            Three simple steps to absolute mastery over your watch progress
+            {t("howItWorks.description")}
           </span>
         </div>
 
@@ -58,16 +67,16 @@ export default function HowItWorksSection() {
           {steps.map((step) => {
             const Icon = step.icon;
             return (
-              <Card key={step.label} className="flex flex-col gap-[10px]">
+              <Card key={step.id} className="flex flex-col gap-[10px]">
                 <div className="flex flex-row justify-between items-center">
                   <span
                     className="
-                        text-sm font-semibold text-primary font-(family-name:--font-jet-brains) text-center
+                        text-sm font-semibold text-primary font-(family-name:--font-jet-brains) text-center uppercase
                         py-1 px-2 w-[80px] bg-surface-hover rounded-[8px]
                         border border-primary
                       "
                   >
-                    {step.step}
+                    {t(step.stepKey)}
                   </span>
                   <Icon
                     size={25}
@@ -75,10 +84,10 @@ export default function HowItWorksSection() {
                     className="text-[#777587]"
                   />
                 </div>
-                <div>
-                  <h4 className="text-base font-semibold">{step.label}</h4>
-                  <span className="block text-left text-sm font-normal text-center text-text-secondary mt-[5px]">
-                    {step.subtitle}
+                <div className="flex flex-col gap-[8px]">
+                  <h4 className="text-base font-semibold">{t(step.labelKey)}</h4>
+                  <span className="block text-left text-sm font-normal text-center text-text-secondary">
+                    {t(step.subtitleKey)}
                   </span>
                 </div>
               </Card>

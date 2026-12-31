@@ -1,0 +1,14 @@
+{
+  "sidebar": {
+    "home": "Home",
+    "features": "Features",
+    "howItWorks": "How It Works",
+    "login": "Log In",
+    "register": "Sign Up",
+    "theme": "Theme",
+    "slogan": {
+      "tagline": "Track. Organize. Enjoy.",
+      "subtitle": "Your personal series tracker."
+    }
+  }
+}

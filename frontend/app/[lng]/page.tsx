@@ -1,5 +1,5 @@
 import HomePage from "@/features/home/components/HomePage";
-import Header from "../components/UI/Header/Header";
+import Header from "../../components/UI/Header/Header";
 import Footer from "@/components/UI/Footer/Footer";
 
 export default function Page() {

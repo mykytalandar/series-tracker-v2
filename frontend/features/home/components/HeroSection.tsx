@@ -1,21 +1,26 @@
 import Container from "@/components/shared/Container/Container";
 import { ArrowRight } from "lucide-react";
+import { getT } from "next-i18next/server";
 import Image from "next/image";
 import Link from "next/link";
 
-export default function HeroSection() {
+export default async function HeroSection() {
+  const { t } = await getT("home");
   return (
     <section>
       <Container className="sm:flex">
         <div className="flex flex-col justify-center gap-5">
           <h2 className="text-5xl font-extrabold">
-            All Your <br className="sm:hidden" />
-            Series. <br />
-            <em className="text-primary not-italic">In One Place.</em>
+            {t("hero.title.allYour")}
+            {" "}
+            <br className="sm:hidden" />
+            {t("hero.title.series")} <br />
+            <em className="text-primary not-italic">
+              {t("hero.title.inOnePlace")}
+            </em>
           </h2>
           <span className="font-medium tracking-tight text-text-secondary sm:w-[80%]">
-            Organize your watchlist, track progress of every episode, and always
-            come back to the moment you left off.
+            {t("hero.description")}
           </span>
           <Link
             href={"/login"}
@@ -27,7 +32,7 @@ export default function HeroSection() {
               lg:hover:bg-primary-hover
             "
           >
-            Get Started
+            {t("hero.getStarted")}
             <ArrowRight />
           </Link>
         </div>
