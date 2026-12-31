@@ -4,5 +4,12 @@
     "login": "Zaloguj się",
     "register": "Zarejestruj się",
     "auth": "Zaloguj się / Załóż konto"
+  },
+  "footer": {
+    "about": "O nas",
+    "faq": "FAQ",
+    "privacyPolicy": "Polityka prywatności",
+    "terms": "Regulamin",
+    "rights": "Wszelkie prawa zastrzeżone."
   }
 }

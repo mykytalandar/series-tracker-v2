@@ -22,6 +22,7 @@
 
   --ee: red;
   --aa: red;
+  --as: red;
 }
 
 
@@ -57,14 +58,9 @@
   transform: scale(1.05);
 }
 
-.image-card--dark {
+.image-card--dark, .github-icon--dark, .linkedin-icon--dark {
   display: none;
 }
-
-.github-icon--dark {
-  display: none;
-}
-
 
 [data-theme="dark"] {
   --background: #0F131C;
@@ -108,19 +104,11 @@
     border: 1px solid var(--primary);
   }
 
-  .github-icon--light {
+  .github-icon--light, .linkedin-icon--light, .image-card--light {
     display: none;
   }
 
-  .github-icon--dark {
-    display: block;
-  }
-
-  .image-card--light {
-    display: none;
-  } 
-
-  .image-card--dark {
+  .github-icon--dark, .linkedin-icon--dark, .image-card--dark {
     display: block;
   }
 }
