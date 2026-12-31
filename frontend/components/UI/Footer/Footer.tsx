@@ -4,6 +4,7 @@ import BrandLogo from "@/components/shared/BrandLogo/BrandLogo";
 import Container from "@/components/shared/Container/Container";
 import Link from "next/link";
 import Image from "next/image";
+import LanguageSwitcher from "@/components/LanguageSwitcher/LanguageSwitcher";
 
 type FooterLinkType = {
   label: string;
@@ -29,7 +30,7 @@ export default function Footer() {
         <div className="flex flex-col gap-[15px]">
           <div className="flex flex-row justify-between">
             <BrandLogo />
-            <div>EN--</div>
+            <LanguageSwitcher variant="footer" />
           </div>
           <ul className="flex flec-row justify-start gap-[15px] pb-[15px] border-b-2 border-border">
             {footerLinks.map((link) => (
@@ -73,13 +74,16 @@ export default function Footer() {
         <ul className="flex flec-row justify-start gap-[15px] pb-[15px] lg:pb-0">
           {footerLinks.map((link) => (
             <li key={link.id}>
-              <Link href={link.href} className="text-sm text-text-secondary hover:text-primary">
+              <Link
+                href={link.href}
+                className="text-sm text-text-secondary hover:text-primary"
+              >
                 {link.label}
               </Link>
             </li>
           ))}
         </ul>
-        <div>EN--</div>
+        <LanguageSwitcher variant="footer" />
       </Container>
     </footer>
   );

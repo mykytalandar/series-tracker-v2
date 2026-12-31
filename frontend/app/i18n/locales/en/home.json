@@ -1,0 +1,54 @@
+{
+  "hero": {
+    "title": {
+      "allYour": "All Your",
+      "series": "Series.",
+      "inOnePlace": "In One Place."
+    },
+    "description": "Organize your watchlist, track progress of every episode, and always come back to the moment you left off.",
+    "getStarted": "Get Started"
+  },
+  "features": {
+    "name": "Features",
+    "title": "Why Series Tracker ?",
+    "description": "Everything you need to keep track of your favorite series.",
+    "precisionTimecode": {
+      "title": "Precision Timecode to the Second",
+      "description": "Never wonder what minute you stopped at. Pinpoint exact timestamps in every episode."
+    },
+    "personalLibrary": {
+      "title": "Complete Personal Library",
+      "description": "Categorize into Watching, Plan to Watch, Completed, and Dropped with one tap."
+    },
+    "watchAnalytics": {
+      "title": "Deep Watch Analytics",
+      "description": "Analyze total watch time, favorite genres, and binge-watching habits."
+    },
+    "searchAndReleases": {
+      "title": "Instant Search & Releases",
+      "description": "Get notified about new seasons and discover your next favorite show."
+    }
+  },
+  "howItWorks": {
+    "name": "How it works",
+    "title": "Three steps to total series control",
+    "description": "Three simple steps to absolute mastery over your watch progress.",
+    "steps": {
+      "step01": {
+        "number": "Step 01",
+        "label": "Create your account",
+        "subtitle": "Sign up in seconds to get started with your personal library."
+      },
+      "step02": {
+        "number": "Step 02",
+        "label": "Add series to your library",
+        "subtitle": "Find your favorite TV shows and add them to your watchlist."
+      },
+      "step03": {
+        "number": "Step 03",
+        "label": "Track your progress",
+        "subtitle": "Keep track of watched episodes and always know where you left off."
+      }
+    }
+  }
+}
