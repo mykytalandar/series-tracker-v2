@@ -4,5 +4,12 @@
     "login": "Log In",
     "register": "Sign Up",
     "auth": "Log in / Sign up"
+  },
+  "footer": {
+    "about": "About",
+    "faq": "FAQ",
+    "privacyPolicy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "rights": "All rights reserved."
   }
 }
